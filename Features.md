@@ -53,4 +53,4 @@
 
 # Function
 
-    Now use php bin/console bacon:g:rest and follow the instructions
+    Now on the console run php bin/console bacon:g:rest and follow the instructions
