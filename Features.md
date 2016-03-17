@@ -1,4 +1,4 @@
-# Rest Bundle
+# How to active Rest Generator
 
 ##AppKernel
 
@@ -45,3 +45,8 @@ rest :
   type : rest 
   resource : "routing_rest.yml"
   prefix : /api
+
+
+# Function
+
+    Now use php bin/console bacon:g:rest and follow the instructions
