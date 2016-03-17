@@ -8,7 +8,7 @@ new JMS\SerializerBundle\JMSSerializerBundle()
 
 ## config.yml
 
-fos_rest:
+     fos_rest:
     param_fetcher_listener: true
     allowed_methods_listener: true
     body_listener: true
@@ -30,6 +30,10 @@ fos_rest:
         include_format: true
     serializer:
         serialize_null:       true
+
+
+
+
 
 ## security.yml
 
