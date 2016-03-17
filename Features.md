@@ -3,10 +3,10 @@
 ##AppKernel
 
 ...
-    new FOS\RestBundle\FOSRestBundle(),
-    new JMS\SerializerBundle\JMSSerializerBundle()
+     new FOS\RestBundle\FOSRestBundle(),
+     new JMS\SerializerBundle\JMSSerializerBundle()
 
-## config.yml
+## config.yml ( with json as default response )
 
      fos_rest:
         param_fetcher_listener: true
@@ -35,7 +35,7 @@
 
 
 
-## security.yml
+## security.yml ( without auth )
 
     api:
         pattern: ^/api(.*)
