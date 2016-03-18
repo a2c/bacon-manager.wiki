@@ -1,4 +1,4 @@
-# How to active Rest Generator
+# How to use the Rest Generator
 
 ##AppKernel
 
