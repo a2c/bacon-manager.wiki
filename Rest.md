@@ -2,9 +2,8 @@
 
 ##AppKernel
 
-
-    ` new FOS\RestBundle\FOSRestBundle(),
-     new JMS\SerializerBundle\JMSSerializerBundle()`
+` new FOS\RestBundle\FOSRestBundle(),
+new JMS\SerializerBundle\JMSSerializerBundle()`
 
 ## config.yml ( with json as default response )
 
