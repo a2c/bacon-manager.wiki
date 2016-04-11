@@ -1,5 +1,5 @@
 ## Authentication
-It provides a flexible framework for user management that aims to handle common tasks such as user registration and password retrieval, a complete security system for your web application.
+It provides a flexible user management system that aims to handle common tasks such as user registration and password retrieval, a complete security system for your web application.
 
 Features include:
 - Users can be stored via Doctrine ORM
