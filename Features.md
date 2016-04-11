@@ -10,12 +10,6 @@ Docker containers wrap up a piece of software in a complete filesystem that cont
 
 *The Docker usage is optional but advised.* 
 
-## Dependency managed with Composer 
-
-Composer manages packages on a per-project basis, installing them in a directory (vendor by default) inside your project. By default it does not install anything globally. Thus, it is a dependency manager. It does however support a "global" project for convenience via the global command. This idea is not new and Composer is strongly inspired by node's npm and ruby's bundler.
-
-See the [Basic usage](https://getcomposer.org/doc/01-basic-usage.md) for more details.
-
 ## Authentication
 
 It provides a flexible user management system that aims to handle common tasks such as user registration and password retrieval, a complete security system for your web application.
@@ -45,6 +39,24 @@ It's powered by a flexible lexer and parser. This allows the developer to define
 The manager runs some tests on the committed code. If the tests fail, you won't be able to commit your changes. This will not only improve your codebase, it will also teach your co-workers to write better code following the best practices you've determined as a tea.m
 
 It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by default.
+
+## Backend Dependency managed with Composer 
+
+Composer manages packages on a per-project basis, installing them in a directory (vendor by default) inside your project. By default it does not install anything globally. Thus, it is a dependency manager. It does however support a "global" project for convenience via the global command. This idea is not new and Composer is strongly inspired by node's npm and ruby's bundler.
+
+See the [Basic usage](https://getcomposer.org/doc/01-basic-usage.md) for more details.
+
+## Frontend Dependency managed with Bower
+
+Bower can manage components that contain HTML, CSS, JavaScript, fonts or even image files. Bower doesn’t concatenate or minify code or do anything else - it just installs the right versions of the packages you need and their dependencies.
+
+## Frontend Scripts optimization with gulp
+
+Gulp is a tool that helps you out with several tasks when it comes to web development. It's often used to do front end tasks like:
+- Spinning up a web server
+- Reloading the browser automatically whenever a file is saved
+- Using preprocessors like Sass or LESS
+- Optimizing assets like CSS, JavaScript, and images
 
 ## Logs by default
 
