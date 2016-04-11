@@ -6,7 +6,7 @@ Symfony is a PHP full-stack web framework. It is written with speed and flexibil
 
 Docker gives developers the freedom to define environments, and create and deploy apps faster and easier, and flexibility for IT ops to quickly respond to change.
 
-It enables developers to own all the code from infrastructure to app, and the manageability for IT ops to standardize, secure and scale the operating environment and gives you choice without complexity, from a laptop to a team, to private infrastructure and public cloud providers.
+Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in. 
 
 ## Dependency managed with Composer 
 
@@ -30,6 +30,13 @@ The bacon manager uses Doctrine as it's Object-relational mapper (ORM), one of i
 
 It provides Extremely flexible and powerful object-mapping and query features, support for both high-level and low-level database programming for all your use-cases and abstract communication with databases.   
 
+## Twig Templating engine
+
+Twig is a modern template engine for PHP. iT compiles templates down to plain optimized PHP code. The overhead compared to regular PHP code was reduced to the very minimum.
+
+Twig has a sandbox mode to evaluate untrusted template code. This allows Twig to be used as a template language for applications where users may modify the template design.  IT's powered by a flexible lexer and parser. This allows the developer to define its own custom tags and filters, and create its own DSL.
+
+
 ## Follows coding standarts
 
 The manager runs some tests on the committed code. If the tests fail, you won't be able to commit your changes. This will not only improve your codebase, it will also teach your co-workers to write better code following the best practices you've determined as a tea.m
@@ -50,6 +57,7 @@ The bacon:doctrine:crdu command generates a basic controller for a given entity 
 By default, the command is run in the interactive mode and asks questions to determine the entity name, the route prefix or whether or not to generate write actions:
 
 ## Optional Features
+
 ### REST ready
 
 With a few lines of configuration, it provides various tools to rapidly develop RESTful API's & applications like: 
@@ -58,3 +66,15 @@ With a few lines of configuration, it provides various tools to rapidly develop 
 - Accept header format negotiation including handling for custom mime types
 - RESTful decoding of HTTP request body and Accept headers
 - Exception controller for sending appropriate HTTP status codes
+
+### RD Station API integration with bundle
+
+RD Station is a Digital Marketing software made to help you generate leads and sales. Tools it offers:
+- Marketing automation 
+- Landing Pages and Lead creation
+- Email Marketing
+- SEO optimization
+- Social Media
+- Contact Manager and Lead Scoring
+- Lead monitoring
+- Planning and analysis
