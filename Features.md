@@ -1,4 +1,15 @@
+## Based on Symfony
+
+Symfony is a PHP full-stack web framework. It is written with speed and flexibility in mind. It allows developers to build better and easy to maintain websites with PHP. Symfony is an open source, community-driven project. 
+
+## Dependency managed with Composer 
+
+Composer manages packages on a per-project basis, installing them in a directory (vendor by default) inside your project. By default it does not install anything globally. Thus, it is a dependency manager. It does however support a "global" project for convenience via the global command. This idea is not new and Composer is strongly inspired by node's npm and ruby's bundler.
+
+See the [Basic usage](https://getcomposer.org/doc/01-basic-usage.md) for more details.
+
 ## Authentication
+
 It provides a flexible user management system that aims to handle common tasks such as user registration and password retrieval, a complete security system for your web application.
 
 Features include:
