@@ -43,7 +43,29 @@ The manager runs some tests on the committed code. If the tests fail, you won't 
 
 It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by default.
 
+## PHPUnit for Test driven development
+
+PHPUnit is a TDD testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks. 
+
+Test-driven development (TDD) is a software development process that relies on the repetition of a very short development cycle: first the developer writes an (initially failing) automated test case that defines a desired improvement or new function, then produces the minimum amount of code to pass that test, and finally refactors the new code to acceptable standards. 
+
+Programmers also apply the concept to improving and debugging legacy code developed with older techniques.
+
+## Fake data for tests
+
+Faker is a PHP library that generates fake data for you. Whether you need to bootstrap your database, create good-looking XML documents, fill-in your persistence to stress test it, or anonymize data taken from a production service, Faker is for you.
+
+## Swift Mailer
+
+Free Feature-rich PHP Mailer,  offering a flexible and elegant object-oriented approach to sending emails with a multitude of features:
+
+- Support servers that require username & password and/or encryption
+- Protect from header injection attacks without stripping request data content
+- Send MIME compliant HTML/multipart emails
+- Handle large attachments and inline/embedded images with low memory use
+
 ## Translatable 
+
 Manage the manager/content languages, with complete CRUD and a change language route already done.
 
 ## CRUD Generator
