@@ -2,6 +2,12 @@
 
 Symfony is a PHP full-stack web framework. It is written with speed and flexibility in mind. It allows developers to build better and easy to maintain websites with PHP. Symfony is an open source, community-driven project. 
 
+## Uses Docker
+
+Docker gives developers the freedom to define environments, and create and deploy apps faster and easier, and flexibility for IT ops to quickly respond to change.
+
+It enables developers to own all the code from infrastructure to app, and the manageability for IT ops to standardize, secure and scale the operating environment and gives you choice without complexity, from a laptop to a team, to private infrastructure and public cloud providers.
+
 ## Dependency managed with Composer 
 
 Composer manages packages on a per-project basis, installing them in a directory (vendor by default) inside your project. By default it does not install anything globally. Thus, it is a dependency manager. It does however support a "global" project for convenience via the global command. This idea is not new and Composer is strongly inspired by node's npm and ruby's bundler.
@@ -34,9 +40,17 @@ It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by defa
 Manage the manager/content languages, with complete CRUD and a change language route already done.
 
 ## CRUD Generator
-With a few answers, the manager generates CRUD Controllers and Views for your entity of choice.
+The bacon:doctrine:crdu command generates a basic controller for a given entity located in a given bundle. This controller allows to perform the five basic operations on a model:
+- Listing all records.
+- Showing one given record identified by its primary key.
+- Creating a new record.
+- Editing an existing record.
+- Deleting an existing record.
 
-## REST ready
+By default, the command is run in the interactive mode and asks questions to determine the entity name, the route prefix or whether or not to generate write actions:
+
+## Optional Features
+### REST ready
 
 With a few lines of configuration, it provides various tools to rapidly develop RESTful API's & applications like: 
 - A View layer to enable output and format agnostic Controllers
