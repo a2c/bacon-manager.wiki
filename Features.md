@@ -46,6 +46,10 @@ The manager runs some tests on the committed code. If the tests fail, you won't 
 
 It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by default.
 
+## Logs by default
+
+Symfony uses Monolog as its default logging interface. Monolog can send your logs to files, sockets, inboxes, databases and various web services. It implements the [PSR-3](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md) interface.
+
 ## PHPUnit for Test driven development
 
 PHPUnit is a TDD testing framework for PHP. It is an instance of the xUnit architecture for unit testing frameworks. 
