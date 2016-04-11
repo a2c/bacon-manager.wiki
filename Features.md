@@ -31,7 +31,7 @@ The manager runs some tests on the committed code. If the tests fail, you won't 
 It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by default.
 
 ## Translatable 
-Content/Structure translation based on locale 
+Manage the manager/content languages, with complete CRUD and a change language route already done.
 
 ## CRUD Generator
 With a few answers, the manager generates CRUD Controllers and Views for your entity of choice.
