@@ -8,7 +8,7 @@ Docker gives developers the freedom to define environments, and create and deplo
 
 Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in. 
 
-The Docker usage is optional but advised.
+*The Docker usage is optional but advised.* 
 
 ## Dependency managed with Composer 
 
@@ -34,8 +34,11 @@ It provides Extremely flexible and powerful object-mapping and query features, s
 
 ## Twig Templating engine
 
-Twig is a modern template engine for PHP. It compiles templates down to plain optimized PHP code. Twig has a sandbox mode to evaluate untrusted template code. This allows Twig to be used as a template language for applications where users may modify the template design.  It's powered by a flexible lexer and parser. This allows the developer to define its own custom tags and filters, and create its own DSL.
+Twig is a modern template engine for PHP. It compiles templates down to plain optimized PHP code. 
 
+Twig has a sandbox mode to evaluate untrusted template code. This allows Twig to be used as a template language for applications where users may modify the template design. 
+
+It's powered by a flexible lexer and parser. This allows the developer to define its own custom tags and filters, and create its own DSL.
 
 ## Follows coding standarts
 
