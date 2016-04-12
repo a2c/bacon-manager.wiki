@@ -74,6 +74,13 @@ Test-driven development (TDD) is a software development process that relies on t
 
 Programmers also apply the concept to improving and debugging legacy code developed with older techniques.
 
+## Easy deployed with Deployer
+
+Deployer is packed with time-saving features and optimisations, best for performance and development.
+Create your own deployment script based on our modular blocks called "recipes". You can find common recipes here and 3rd party ones here. It has a very clean and well tested code. The repository is watched by many code quality tools, and every pull request is also checked by QA tools.
+
+Rollback if something is wrong, a simple rollback to the previous release is possible. Prepare codebase, warm cache, do other stuff, and then deploy them with symlinks! Deployer can run tasks in parallel, no other extension is required! It keeps consistency between servers, even in parallel mode! If one task fails, subsequent tasks will not be executed on all servers.
+
 ## Fake data for tests
 
 Faker is a PHP library that generates fake data for you. Whether you need to bootstrap your database, create good-looking XML documents, fill-in your persistence to stress test it, or anonymize data taken from a production service, Faker is for you.
@@ -92,6 +99,7 @@ Free Feature-rich PHP Mailer,  offering a flexible and elegant object-oriented a
 Manage the manager/content languages, with complete CRUD and a change language route already done.
 
 ## CRUD Generator
+
 The bacon:doctrine:crdu command generates a basic controller for a given entity located in a given bundle. This controller allows to perform the five basic operations on a model:
 - Listing all records.
 - Showing one given record identified by its primary key.
@@ -103,14 +111,9 @@ By default, the command is run in the interactive mode and asks questions to det
 
 ## Optional Features
 
-### REST ready
+### Object Oriented Menus
 
-With a few lines of configuration, it provides various tools to rapidly develop RESTful API's & applications like: 
-- A View layer to enable output and format agnostic Controllers
-- A custom route loader to generate url's following REST conventions.
-- Accept header format negotiation including handling for custom mime types
-- RESTful decoding of HTTP request body and Accept headers
-- Exception controller for sending appropriate HTTP status codes
+The [Bacon Menu bundle](https://github.com/a2c/BaconMenuBundle) is Object Oriented menus for your Symfony project.
 
 ### RD Station API integration with bundle
 
