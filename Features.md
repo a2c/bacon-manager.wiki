@@ -10,6 +10,10 @@ Docker containers wrap up a piece of software in a complete filesystem that cont
 
 *The Docker usage is optional but advised.* 
 
+## Integrated with the Admin LTE Template
+
+AdminLTE is a popular open source WebApp template for admin dashboards and control panels. It is a responsive HTML template that is based on the CSS framework Bootstrap 3. It utilizes all of the Bootstrap components in its design and re-styles many commonly used plugins to create a consistent design that can be used as a user interface for backend applications. AdminLTE is based on a modular design, which allows it to be easily customized and built upon. This documentation will guide you through installing the template and exploring the various components that are bundled with the template. 
+
 ## Authentication
 
 It provides a flexible user management system that aims to handle common tasks such as user registration and password retrieval, a complete security system for your web application.
@@ -38,7 +42,7 @@ It's powered by a flexible lexer and parser. This allows the developer to define
 
 The manager runs some tests on the committed code. If the tests fail, you won't be able to commit your changes. This will not only improve your codebase, it will also teach your co-workers to write better code following the best practices you've determined as a tea.m
 
-It follows the standards defined in the PSR-0, PSR-1 and PSR-2 documents by default.
+It follows the standards defined in the PSR-1, PSR-2 and PSR-4 documents by default.
 
 ## Backend Dependency managed with Composer 
 
