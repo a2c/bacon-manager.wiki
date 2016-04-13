@@ -113,7 +113,7 @@ By default, the command is run in the interactive mode and asks questions to det
 
 ### Rest generator
 
-The manager provides various tools to rapidly develop RESTful API's & applications. 
+The manager provides a [REST generator](https://github.com/a2c/bacon-manager/wiki/Rest) and various tools to rapidly develop RESTful API's & applications. 
 Features include:
 
 - A View layer to enable output and format agnostic Controllers
