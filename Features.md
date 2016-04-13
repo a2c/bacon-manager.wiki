@@ -111,6 +111,17 @@ By default, the command is run in the interactive mode and asks questions to det
 
 ## Optional Features
 
+### Rest generator
+
+The manager provides various tools to rapidly develop RESTful API's & applications. 
+Features include:
+
+- A View layer to enable output and format agnostic Controllers
+- A custom route loader to generate url's following REST conventions
+- Accept header format negotiation including handling for custom mime types
+- RESTful decoding of HTTP request body and Accept headers
+- Exception controller for sending appropriate HTTP status codes
+
 ### Object Oriented Menus
 
 The [Bacon Menu bundle](https://github.com/a2c/BaconMenuBundle) is Object Oriented menus for your Symfony project.
