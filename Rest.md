@@ -14,7 +14,7 @@
 
 ## config.yml ( with json as default response )
 
-     fos_rest:
+    fos_rest:
         param_fetcher_listener: true
         allowed_methods_listener: true
         body_listener: true
