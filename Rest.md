@@ -1,5 +1,12 @@
 # How to use the Rest Generator
 
+## composer.json
+    "require": {
+        ...
+        "friendsofsymfony/rest-bundle": "*",
+        "jms/serializer-bundle" : "*"
+    },
+
 ##AppKernel
 
     new FOS\RestBundle\FOSRestBundle(),
@@ -34,7 +41,7 @@
 
 
 
-## security.yml ( without auth )
+## config/security.yml ( without auth )
 
     api:
         pattern: ^/api(.*)
@@ -42,13 +49,19 @@
         anonymous: true
 
 
-## routing.yml 
+## config/routing.yml 
 
     rest : 
       type : rest 
       resource : "routing_rest.yml"
       prefix : /api
 
+## config/services.yml
+
+    bacon.rest_generator:
+        class: Bacon\Bundle\GeneratorBundle\Rest\RestDoctrineCommand
+        tags:
+            -  { name: console.command }
 
 # Function
 
