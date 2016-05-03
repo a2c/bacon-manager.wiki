@@ -43,18 +43,25 @@
 
 ## config/security.yml ( without auth )
 
-    api:
-        pattern: ^/api(.*)
-        stateless: true
-        anonymous: true
+        auth:
+            pattern: /auth(.*)
+            anonymous: true
 
+    access_control: 
+        ....
+        - { path: ^/auth/login, role: IS_AUTHENTICATED_ANONYMOUSLY }
 
 ## config/routing.yml 
 
     rest : 
-      type : rest 
-      resource : "routing_rest.yml"
-      prefix : /api
+        type : rest 
+        resource : "routing_rest.yml"
+        prefix : /api
+
+    auth_login:
+        resource: "@BaconUserBundle/Controller/Rest/AuthRestController.php"
+        type:     rest
+        prefix : /auth
 
 ## config/services.yml
 
