@@ -9,6 +9,7 @@
 
 ##AppKernel
 
+    new Bacon\Custom\RestBundle\BaconCustomRestBundle(),
     new FOS\RestBundle\FOSRestBundle(),
     new JMS\SerializerBundle\JMSSerializerBundle()
 
@@ -59,7 +60,7 @@
         prefix : /api
 
     auth_login:
-        resource: "@BaconUserBundle/Controller/Rest/AuthRestController.php"
+        resource: "@BaconCustomRestBundle/Controller/Rest/AuthRestController.php"
         type:     rest
         prefix : /auth
 
