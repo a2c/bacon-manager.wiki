@@ -9,7 +9,9 @@
 ##AppKernel
     $bundles = array(
     ....
-         new Bacon\Bundle\RestBundle\BaconRestBundle()
+         new Bacon\Bundle\RestBundle\BaconRestBundle(),
+         new FOS\RestBundle\FOSRestBundle(),
+         new JMS\SerializerBundle\JMSSerializerBundle()
     )
 
 ## config.yml ( with json as default response )
