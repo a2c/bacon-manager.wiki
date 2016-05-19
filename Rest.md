@@ -7,10 +7,12 @@
     },
 
 ##AppKernel
-
-    new Bacon\Bundle\RestBundle\BaconRestBundle(),
-    new FOS\RestBundle\FOSRestBundle(),
-    new JMS\SerializerBundle\JMSSerializerBundle()
+    $bundles = array(
+    ....
+         new Bacon\Bundle\RestBundle\BaconRestBundle(),
+         new FOS\RestBundle\FOSRestBundle(),
+         new JMS\SerializerBundle\JMSSerializerBundle()
+    )
 
 ## config.yml ( with json as default response )
 
@@ -37,11 +39,7 @@
         serializer:
             serialize_null:       true
 
-
-
-
-
-## config/security.yml ( without auth )
+## config/security.yml
 
         auth:
             pattern: /auth(.*)
@@ -69,6 +67,10 @@
         class: Bacon\Bundle\RestBundle\Command\RestDoctrineCommand
         tags:
             -  { name: console.command }
+
+## How to use Authorization
+
+    Make a POST request to /auth/login with a json containing your usename and password, it will return a apiKey use it as a X-Authorization Header to make requests.
 
 # Function
 
