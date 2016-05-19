@@ -1,15 +1,14 @@
 # How to use the Rest Generator
 
 ## composer.json
-    "require": {
+    "require-dev": {
         ...
-        "friendsofsymfony/rest-bundle": "*",
-        "jms/serializer-bundle" : "*"
+        "baconmanager/rest-bundle": "dev-master"
     },
 
 ##AppKernel
 
-    new Bacon\Custom\RestBundle\BaconCustomRestBundle(),
+    new Bacon\Bundle\RestBundle\BaconRestBundle(),
     new FOS\RestBundle\FOSRestBundle(),
     new JMS\SerializerBundle\JMSSerializerBundle()
 
@@ -60,14 +59,14 @@
         prefix : /api
 
     auth_login:
-        resource: "@BaconCustomRestBundle/Controller/Rest/AuthRestController.php"
+        resource: "@BaconRestBundle/Controller/AuthController.php"
         type:     rest
         prefix : /auth
 
 ## config/services.yml
 
     bacon.rest_generator:
-        class: Bacon\Bundle\GeneratorBundle\Rest\RestDoctrineCommand
+        class: Bacon\Bundle\RestBundle\Command\RestDoctrineCommand
         tags:
             -  { name: console.command }
 
